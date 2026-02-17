@@ -1,0 +1,12 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "schema": {
+    "response": "string - The chat response to the customer query",
+    "confidence": "string - high, medium, or low",
+    "category": "string - general, billing, technical, product, other"
+  }
+}

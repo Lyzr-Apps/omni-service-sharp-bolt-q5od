@@ -1,0 +1,18 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_id": "6993c232daf10133fd24fc5b",
+  "description": "Handles text-based customer queries via a conversational chat interface; retrieves answers from the business knowledge base and maintains conversational memory",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "confidence": "string",
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The chat response to the customer query",
+    "confidence": "How confident the agent is: high, medium, or low",
+    "category": "The category of the query: general, billing, technical, product, other"
+  }
+}

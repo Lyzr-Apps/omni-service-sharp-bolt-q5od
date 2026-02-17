@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "chat_support_agent": {
+      "agent_id": "6993c232daf10133fd24fc5b",
+      "name": "Chat Support Agent",
+      "type": "text",
+      "has_knowledge_base": true
+    },
+    "voice_support_agent": {
+      "agent_id": "6993c23328f956cd38c67053",
+      "name": "Voice Support Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "has_voice": true
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "6993c21e869797813b09b8f8",
+    "rag_name": "OmniServe Business KB"
+  }
+}
